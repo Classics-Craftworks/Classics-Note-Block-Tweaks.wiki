@@ -1,9 +1,9 @@
 ## 2026
 
-### 26.1 - 26.4
+### 26.1 - 26.4.1
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| **26.1 - 26.4** | [**v1.0.0**](https://modrinth.com/resourcepack/classics-note-block-tweaks/version/v1.0.0) |
+| **26.1 - 26.4.1** | [**v1.0.0**](https://modrinth.com/resourcepack/classics-note-block-tweaks/version/v1.0.0) |
 
 ## 1.21
 
